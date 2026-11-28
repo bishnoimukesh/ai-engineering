@@ -2,7 +2,7 @@
 
 - Started: 2026-11-23 (Monday)
 - Last session: 2026-11-28 (Saturday)
-- Now: Week 1, Lesson 1 (what is an LLM) - in progress
+- Now: Week 1, Lesson 2 (tokens) - not started
 - Next: Week 1, Lesson 2 (tokens, BPE tokenizer, "strawberry")
 
 ## Session log
@@ -11,13 +11,13 @@
 - 2026-11-24 Tue: linked the repo to Claude. p1: "cat" (right), "1/2" then "6" then "7, 2/7" (right on redo 2). p2: told after 6 tries. Wrapped up; note in `notes/2026-11-24-next-word-odds-and-temperature-0.md`.
 - 2026-11-25 Wed: explain-back done with a new case (2 sentences needed, a tie is not enough). p3 told. TODO 1 written and running. TODO 2 done (`>` keeps the first on a tie). TODO 3 done: 9 of 10 sentences NEW.
 - 2026-11-26 Thu (00:45): q1 done after two misses. Wrapped up; note in `notes/2026-11-25-sampling-temperature-1-and-hallucination.md`.
-- 2026-11-28 Sat: q2 done (first used 0.8 x 3, fixed to 0.8 x 4 = 3.2, "a"). q3 done.
+- 2026-11-28 Sat: q2 done (first used 0.8 x 3, fixed to 0.8 x 4 = 3.2, "a"). q3 and q4 done. Lesson 1 passed.
 
 ## Where I stopped
 
-- Week 1, Lesson 1, Part 5 (explain it back): q1, q2 and q3 done. All Lesson 1 code is done.
-- Next step: q4 (is temperature 0 always correct?).
-- After that: Lesson 2, tokens (BPE tokenizer from scratch, "strawberry").
+- Week 1, Lesson 1 passed (all code and q1 to q4 done).
+- Next step: Lesson 2, tokens (BPE tokenizer from scratch, "strawberry").
+- Also due this week: the Week 1 system design question.
 
 ## Timetable
 
@@ -28,7 +28,7 @@
 
 ## Week 1: tokens, embeddings, attention, sampling and temperature
 
-- Lesson 1: what is an LLM (next-word counts, temperature 0 and 1, hallucination) - in progress
+- Lesson 1: what is an LLM (next-word counts, temperature 0 and 1, hallucination) - passed 2026-11-28
 - Lesson 2: tokens (BPE tokenizer from scratch, "strawberry")
 - Lesson 2b: look back 2 words instead of 1
 - Lesson 3: embeddings

@@ -73,3 +73,9 @@ Output: 9 of 10 sentences are `NEW`, e.g. `the dog sat on the mat`. Each pair of
 **q3.** How did the model write `the dog sat on the mat` (NEW), and why is that like a ChatGPT hallucination?
 - My answer: The model builds a sentence by predicting one word (token) at a time based on patterns it learned in training. It doesn't memorize every sentence, so it can make new combinations. It's the same reason ChatGPT hallucinates: it is built to predict what comes next, not to check whether it's true, so it can write something that sounds right but is wrong.
 - Correction: our tiny model learns only word pairs, not "how language fits together". The sentence is stitched from sentence 2 (`the dog sat on the`) and sentence 1 (`the mat <end>`), joined at "the", which it sees as one word with no memory of the past.
+
+**q4.** "Use temperature 0 in production, because then the model always gives the correct answer." What's wrong?
+- My answer: Temperature 0 makes the responses more predictable and consistent, but it doesn't guarantee correctness. Even at temperature 0, the model can confidently generate a wrong answer: a guess presented as sure. Temperature controls randomness, not factual accuracy.
+- Evidence from my model: temperature 0 wrote `the cat sat on the cat sat on the cat sat on`, the most likely word every step, and still a broken sentence that never ends. Most likely is not the same as true. Also, Anthropic's docs say Claude at temperature 0.0 is still not fully deterministic.
+
+**Lesson 1 passed.**
