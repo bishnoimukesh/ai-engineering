@@ -69,3 +69,7 @@ Output: 9 of 10 sentences are `NEW`, e.g. `the dog sat on the mat`. Each pair of
 
 **q2.** `pickByOdds` gets `{ the: 3, a: 1 }` and `random()` = 0.8. Which word?
 - My answer: **3.2, "a"**. total = 3 + 1 = 4, point = 0.8 x 4 = 3.2. 3.2 - 3 = 0.2 (not below 0), 0.2 - 1 = -0.8 (below 0), so "a".
+
+**q3.** How did the model write `the dog sat on the mat` (NEW), and why is that like a ChatGPT hallucination?
+- My answer: The model builds a sentence by predicting one word (token) at a time based on patterns it learned in training. It doesn't memorize every sentence, so it can make new combinations. It's the same reason ChatGPT hallucinates: it is built to predict what comes next, not to check whether it's true, so it can write something that sounds right but is wrong.
+- Correction: our tiny model learns only word pairs, not "how language fits together". The sentence is stitched from sentence 2 (`the dog sat on the`) and sentence 1 (`the mat <end>`), joined at "the", which it sees as one word with no memory of the past.
