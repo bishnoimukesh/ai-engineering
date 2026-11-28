@@ -66,3 +66,6 @@ Output: 9 of 10 sentences are `NEW`, e.g. `the dog sat on the mat`. Each pair of
 
 **q1.** Why does temperature 0 never reach `<end>`?
 - My answer: because "cat" has more count. After "the", cat is 2 and mat, rug, fish, bone are 1 each, so "the" always goes to "cat". `<end>` only follows mat, rug, fish or bone, so it is never reached and the output loops.
+
+**q2.** `pickByOdds` gets `{ the: 3, a: 1 }` and `random()` = 0.8. Which word?
+- My answer: **3.2, "a"**. total = 3 + 1 = 4, point = 0.8 x 4 = 3.2. 3.2 - 3 = 0.2 (not below 0), 0.2 - 1 = -0.8 (below 0), so "a".
