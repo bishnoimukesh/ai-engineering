@@ -1,7 +1,7 @@
 # My progress
 
 - Started: 2026-11-23 (Monday)
-- Last session: 2026-11-29 (Sunday)
+- Last session: 2026-11-29 (Sunday), wrapped up 23:15
 - Now: Week 1, Lesson 2b (look back 2 words) - not started
 - Next: Week 1, Lesson 3 (embeddings)
 
@@ -12,12 +12,13 @@
 - 2026-11-25 Wed: explain-back done with a new case (2 sentences needed, a tie is not enough). p3 told. TODO 1 written and running. TODO 2 done (`>` keeps the first on a tie). TODO 3 done: 9 of 10 sentences NEW.
 - 2026-11-26 Thu (00:45): q1 done after two misses. Wrapped up; note in `notes/2026-11-25-sampling-temperature-1-and-hallucination.md`.
 - 2026-11-28 Sat: q2 done (first used 0.8 x 3, fixed to 0.8 x 4 = 3.2, "a"). q3 and q4 done. Lesson 1 passed.
-- 2026-11-29 Sun: started Lesson 2. Week 1 review and system design question moved to next week. L2 p1 done ("er", 11). p2, p3 guessed. TODO 1, 2, 3 done (strawberry = straw | berry). q1 to q4 done. Lesson 2 passed.
+- 2026-11-29 Sun: started Lesson 2. Week 1 review and system design question moved to next week. L2 p1 done ("er", 11). p2, p3 guessed. TODO 1, 2, 3 done (strawberry = straw | berry). q1 to q4 done. Lesson 2 passed. Wrapped up; note in `notes/2026-11-29-tokens-and-bpe.md`.
 
 ## Where I stopped
 
-- Week 1, Lesson 2 passed (all code and q1 to q4 done).
-- Next step: Lesson 2b, make the Lesson 1 model look back 2 words instead of 1.
+- Week 1, Lessons 1 and 2 passed.
+- Next step: Lesson 2b, make the Lesson 1 model look back 2 words instead of 1, and see what changes.
+- Then: Lesson 3 (embeddings), Lesson 4 (attention), then Week 2 (the raw Claude API).
 - Moved to next week, with Week 2: the Week 1 review and the Week 1 system design question.
 
 ## Timetable
