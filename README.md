@@ -5,6 +5,7 @@ My own path through the 12-week AI engineering roadmap. Lesson code lives in `we
 ```bash
 npm install
 npm run lesson1
+npm run lesson2
 ```
 
 ## How sessions work

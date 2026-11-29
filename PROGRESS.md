@@ -1,8 +1,8 @@
 # My progress
 
 - Started: 2026-11-23 (Monday)
-- Last session: 2026-11-28 (Saturday)
-- Now: Week 1, Lesson 2 (tokens) - not started
+- Last session: 2026-11-29 (Sunday)
+- Now: Week 1, Lesson 2 (tokens) - in progress
 - Next: Week 1, Lesson 2 (tokens, BPE tokenizer, "strawberry")
 
 ## Session log
@@ -12,12 +12,13 @@
 - 2026-11-25 Wed: explain-back done with a new case (2 sentences needed, a tie is not enough). p3 told. TODO 1 written and running. TODO 2 done (`>` keeps the first on a tie). TODO 3 done: 9 of 10 sentences NEW.
 - 2026-11-26 Thu (00:45): q1 done after two misses. Wrapped up; note in `notes/2026-11-25-sampling-temperature-1-and-hallucination.md`.
 - 2026-11-28 Sat: q2 done (first used 0.8 x 3, fixed to 0.8 x 4 = 3.2, "a"). q3 and q4 done. Lesson 1 passed.
+- 2026-11-29 Sun: started Lesson 2. Week 1 review and system design question moved to next week.
 
 ## Where I stopped
 
-- Week 1, Lesson 1 passed (all code and q1 to q4 done).
-- Next step: Lesson 2, tokens (BPE tokenizer from scratch, "strawberry").
-- Also due this week: the Week 1 system design question.
+- Week 1, Lesson 2 (tokens): lesson files ready in `weeks/week-01/lesson-02-tokens/`. Part 1 puzzle (p1 to p3) not answered yet.
+- Next step: p1 to p3, then TODO 1 (`countPairs`) in `bpe.ts`.
+- Moved to next week, with Week 2: the Week 1 review and the Week 1 system design question.
 
 ## Timetable
 
@@ -33,7 +34,8 @@
 - Lesson 2b: look back 2 words instead of 1
 - Lesson 3: embeddings
 - Lesson 4: attention (the intuition)
-- System design question: not started
+- System design question: moved to next week (with Week 2)
+- Week 1 review: moved to next week (with Week 2)
 
 ## Roadmap
 
