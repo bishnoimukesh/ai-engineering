@@ -58,3 +58,8 @@ strawberry -> `straw | berry`, ids `[19, 17]`. straws -> `straw | s`. raspberry 
 **q3.** Tokenize "strawberries" by hand.
 - My answer: **straw | b | err | i | e | s** (6 tokens). No "y", so err + y and b + erry never happen, and "berr" stays split as b | err.
 - Bonus: "i" is not in the training text either, so its ID is `?`.
+
+**q4.** Why does a rarely seen word cost more?
+- My answer: Rare words cost more tokens because the tokenizer hasn't learned common merged patterns for them, so it breaks them into smaller pieces. Text full of rare words, code, names, or less-represented languages may use more tokens, increasing cost and reducing how much text fits in the context window.
+
+**Lesson 2 passed.**
