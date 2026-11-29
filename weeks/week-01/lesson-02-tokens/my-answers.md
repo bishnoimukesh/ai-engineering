@@ -50,3 +50,7 @@ strawberry -> `straw | berry`, ids `[19, 17]`. straws -> `straw | s`. raspberry 
 - My answer: An LLM struggles because it processes text as tokens or subwords rather than individual characters, making exact counting difficult. To get 3, it needs to decompose "strawberry" into individual letters, scan each character, identify every `r`, and count them.
 - Correction: the model can't decompose the IDs itself, because the letters are not in its input. It would need to have already learned, from training text, that token 19 ("straw") holds 1 r and token 17 ("berry") holds 2. That knowledge is fuzzy, so it can answer 2.
 - My p3 guess ("yes, it can index the pairs") was wrong: the pairs only exist inside the tokenizer.
+
+**q2.** Why did "p" get a `?`, and why do bytes fix it?
+- My answer: "p" has no learned token ID, because the starting vocabulary only has letters from the training text. Starting from bytes fixes it because all 256 byte values are in the vocabulary from the beginning. Every character can be written as one or more bytes, so there is always a valid representation.
+- Note: "p" appears nowhere in the training text, so it was never in the starting vocabulary.
