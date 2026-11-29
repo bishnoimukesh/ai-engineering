@@ -43,3 +43,10 @@ for (const [a, b] of merges) {
 ```
 
 strawberry -> `straw | berry`, ids `[19, 17]`. straws -> `straw | s`. raspberry -> `ra | s | p | berry`, with `?` for "p".
+
+## Part 5: explain it back
+
+**q1.** Why do LLMs struggle to count the r's in "strawberry"?
+- My answer: An LLM struggles because it processes text as tokens or subwords rather than individual characters, making exact counting difficult. To get 3, it needs to decompose "strawberry" into individual letters, scan each character, identify every `r`, and count them.
+- Correction: the model can't decompose the IDs itself, because the letters are not in its input. It would need to have already learned, from training text, that token 19 ("straw") holds 1 r and token 17 ("berry") holds 2. That knowledge is fuzzy, so it can answer 2.
+- My p3 guess ("yes, it can index the pairs") was wrong: the pairs only exist inside the tokenizer.
