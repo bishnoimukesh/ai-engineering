@@ -56,11 +56,14 @@ export function mergePair(tokens: string[], a: string, b: string): string[] {
   const out: string[] = [];
   let i = 0;
   while (i < tokens.length) {
-    // TODO(human): if tokens[i] is `a` AND tokens[i + 1] is `b`,
-    //   push a + b and move i forward by 2.
-    // Otherwise push tokens[i] and move i forward by 1.
-    // 4 to 8 lines.
-    throw new Error("TODO(human): mergePair");
+    // TODO 2 (done): merge `a` followed by `b`, else keep the token. Step by 2 or 1.
+    if (i + 1 < tokens.length && tokens[i] === a && tokens[i + 1] === b) {
+      out.push(a + b);
+      i += 2;
+    } else {
+      out.push(tokens[i]);
+      i += 1;
+    }
   }
   return out;
 }
@@ -90,7 +93,10 @@ export function train(text: string, numMerges: number): [string, string][] {
 // Split the word into letters, then apply every learned merge, in the order learned.
 export function encode(word: string, merges: [string, string][]): string[] {
   let tokens = [...word];
-  // TODO(human): loop over `merges` and apply each one with mergePair. 2 to 3 lines.
+  // TODO 3 (done): apply every learned merge, in the order learned.
+  for (const [a, b] of merges) {
+    tokens = mergePair(tokens, a, b);
+  }
   return tokens;
 }
 
