@@ -12,12 +12,12 @@
 - 2026-11-25 Wed: explain-back done with a new case (2 sentences needed, a tie is not enough). p3 told. TODO 1 written and running. TODO 2 done (`>` keeps the first on a tie). TODO 3 done: 9 of 10 sentences NEW.
 - 2026-11-26 Thu (00:45): q1 done after two misses. Wrapped up; note in `notes/2026-11-25-sampling-temperature-1-and-hallucination.md`.
 - 2026-11-28 Sat: q2 done (first used 0.8 x 3, fixed to 0.8 x 4 = 3.2, "a"). q3 and q4 done. Lesson 1 passed.
-- 2026-11-29 Sun: started Lesson 2. Week 1 review and system design question moved to next week.
+- 2026-11-29 Sun: started Lesson 2. Week 1 review and system design question moved to next week. L2 p1 done ("er", 11).
 
 ## Where I stopped
 
-- Week 1, Lesson 2 (tokens): lesson files ready in `weeks/week-01/lesson-02-tokens/`. Part 1 puzzle (p1 to p3) not answered yet.
-- Next step: p1 to p3, then TODO 1 (`countPairs`) in `bpe.ts`.
+- Week 1, Lesson 2 (tokens): lesson files ready in `weeks/week-01/lesson-02-tokens/`. Part 1: p1 done ("er", 11). p2 and p3 not answered yet.
+- Next step: p2 and p3, then TODO 1 (`countPairs`) in `bpe.ts`.
 - Moved to next week, with Week 2: the Week 1 review and the Week 1 system design question.
 
 ## Timetable
@@ -44,6 +44,8 @@
 - Phase 3 (weeks 9 to 12): Agents in production
 
 ## Misconceptions to revisit
+
+- L2 p1: counted 5 (different words with "er") instead of 11 (every copy). Same pattern as L1 p1: forgetting that repeats count. Fixed with a times x 1 table.
 
 - L1 q1: twice said "cat" and the end-words were tied after "the" (they are 2 vs 1). Mixed it up with the sat/ate tie after "cat". Fixed by tracing `pickTop` by hand. Re-check: read the counts before applying the tie rule.
 
