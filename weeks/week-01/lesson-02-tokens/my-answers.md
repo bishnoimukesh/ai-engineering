@@ -54,3 +54,7 @@ strawberry -> `straw | berry`, ids `[19, 17]`. straws -> `straw | s`. raspberry 
 **q2.** Why did "p" get a `?`, and why do bytes fix it?
 - My answer: "p" has no learned token ID, because the starting vocabulary only has letters from the training text. Starting from bytes fixes it because all 256 byte values are in the vocabulary from the beginning. Every character can be written as one or more bytes, so there is always a valid representation.
 - Note: "p" appears nowhere in the training text, so it was never in the starting vocabulary.
+
+**q3.** Tokenize "strawberries" by hand.
+- My answer: **straw | b | err | i | e | s** (6 tokens). No "y", so err + y and b + erry never happen, and "berr" stays split as b | err.
+- Bonus: "i" is not in the training text either, so its ID is `?`.
