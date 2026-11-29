@@ -26,8 +26,9 @@ export function countPairs(words: string[][]): Map<Pair, number> {
   const counts = new Map<Pair, number>();
   for (const word of words) {
     for (let i = 0; i < word.length - 1; i++) {
-      // TODO(human): add 1 to the count of the pair (word[i], word[i + 1]).
-      // Use pairKey(). Same pattern as Lesson 1's train(). 2 to 3 lines.
+      // TODO 1 (done): add 1 to the count of the pair (word[i], word[i + 1]).
+      const key = pairKey(word[i], word[i + 1]);
+      counts.set(key, (counts.get(key) ?? 0) + 1);
     }
   }
   return counts;
