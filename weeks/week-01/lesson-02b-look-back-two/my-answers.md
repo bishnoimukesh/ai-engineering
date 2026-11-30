@@ -6,3 +6,6 @@
 - My answer: **the cat sat on the mat**.
 - Trace: `<start> the` -> cat, `the cat` -> sat (tie with ate, first seen), `cat sat` -> on, `sat on` -> the, `on the` -> mat (tie with rug, first seen), `the mat` -> `<end>`.
 - In Lesson 1 (1 word of context) this looped forever. With 2 words, "on the" is different from "<start> the", so the loop is gone.
+
+**p2.** (guess) At temperature 1, more, fewer or the same number of NEW sentences than Lesson 1's 9 of 10?
+- My guess: **fewer, about 4 NEW**. Each tie ("sat or ate", "mat or rug") is a chance for a new sentence.
