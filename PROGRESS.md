@@ -1,8 +1,8 @@
 # My progress
 
 - Started: 2026-11-23 (Monday)
-- Last session: 2026-11-29 (Sunday), wrapped up 23:15
-- Now: Week 1, Lesson 2b (look back 2 words) - not started
+- Last session: 2026-11-30 (Monday)
+- Now: Week 1, Lesson 2b (look back 2 words) - in progress
 - Next: Week 1, Lesson 3 (embeddings)
 
 ## Session log
@@ -13,11 +13,13 @@
 - 2026-11-26 Thu (00:45): q1 done after two misses. Wrapped up; note in `notes/2026-11-25-sampling-temperature-1-and-hallucination.md`.
 - 2026-11-28 Sat: q2 done (first used 0.8 x 3, fixed to 0.8 x 4 = 3.2, "a"). q3 and q4 done. Lesson 1 passed.
 - 2026-11-29 Sun: started Lesson 2. Week 1 review and system design question moved to next week. L2 p1 done ("er", 11). p2, p3 guessed. TODO 1, 2, 3 done (strawberry = straw | berry). q1 to q4 done. Lesson 2 passed. Wrapped up; note in `notes/2026-11-29-tokens-and-bpe.md`.
+- 2026-11-30 Mon: started Lesson 2b.
 
 ## Where I stopped
 
 - Week 1, Lessons 1 and 2 passed.
-- Next step: Lesson 2b, make the Lesson 1 model look back 2 words instead of 1, and see what changes.
+- Lesson 2b: files ready in `weeks/week-01/lesson-02b-look-back-two/`. Part 1 puzzle (p1, p2) not answered yet.
+- Next step: p1 and p2, then TODO 1 (`train2`).
 - Then: Lesson 3 (embeddings), Lesson 4 (attention), then Week 2 (the raw Claude API).
 - Moved to next week, with Week 2: the Week 1 review and the Week 1 system design question.
 
@@ -32,7 +34,7 @@
 
 - Lesson 1: what is an LLM (next-word counts, temperature 0 and 1, hallucination) - passed 2026-11-28
 - Lesson 2: tokens (BPE tokenizer from scratch, "strawberry") - passed 2026-11-29
-- Lesson 2b: look back 2 words instead of 1
+- Lesson 2b: look back 2 words instead of 1 - in progress
 - Lesson 3: embeddings
 - Lesson 4: attention (the intuition)
 - System design question: moved to next week (with Week 2)

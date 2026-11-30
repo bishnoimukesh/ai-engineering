@@ -5,7 +5,8 @@
   "scripts": {
     "lesson1": "tsx weeks/week-01/lesson-01-what-is-an-llm/next-word.ts",
     "l1": "tsx weeks/week-01/lesson-01-what-is-an-llm/next-word.ts",
-    "lesson2": "tsx weeks/week-01/lesson-02-tokens/bpe.ts"
+    "lesson2": "tsx weeks/week-01/lesson-02-tokens/bpe.ts",
+    "lesson2b": "tsx weeks/week-01/lesson-02b-look-back-two/two-words.ts"
   },
   "devDependencies": {
     "tsx": "4.19.2",
