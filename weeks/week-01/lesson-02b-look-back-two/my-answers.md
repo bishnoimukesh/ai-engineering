@@ -18,3 +18,13 @@ const inner = counts.get(key) ?? new Map<string, number>();
 inner.set(next, (inner.get(next) ?? 0) + 1);
 counts.set(key, inner);
 ```
+
+## Part 3: TODO 2, slide the window
+
+```ts
+prev = current;
+current = next;
+```
+
+Temperature 0: `the cat sat on the mat` (matches p1).
+Temperature 1: **6 of 10 NEW** (Lesson 1: 9 of 10). My p2 guess was fewer, about 4: the direction was right.

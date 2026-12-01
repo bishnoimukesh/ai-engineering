@@ -75,10 +75,9 @@ export function generate2(
     const next = pick(options);
     if (next === END) break;
     out.push(next);
-    // TODO(human): slide the window one word forward.
-    // After this, `prev` and `current` must be the last 2 words of `out`. 2 lines.
-    // Careful with the order.
-    throw new Error("TODO(human): slide the window");
+    // TODO 2 (done): slide the window one word forward. Order matters.
+    prev = current;
+    current = next;
   }
   return out.join(" ");
 }
