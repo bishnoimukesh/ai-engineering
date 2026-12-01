@@ -9,3 +9,12 @@
 
 **p2.** (guess) At temperature 1, more, fewer or the same number of NEW sentences than Lesson 1's 9 of 10?
 - My guess: **fewer, about 4 NEW**. Each tie ("sat or ate", "mat or rug") is a chance for a new sentence.
+
+## Part 2: TODO 1, train2
+
+```ts
+const key = contextKey(words[i - 2], words[i - 1]);
+const inner = counts.get(key) ?? new Map<string, number>();
+inner.set(next, (inner.get(next) ?? 0) + 1);
+counts.set(key, inner);
+```

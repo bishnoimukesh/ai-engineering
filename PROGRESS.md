@@ -1,7 +1,7 @@
 # My progress
 
 - Started: 2026-11-23 (Monday)
-- Last session: 2026-11-30 (Monday), wrapped up 23:55
+- Last session: 2026-12-02 (Wednesday, after midnight)
 - Now: Week 1, Lesson 2b (look back 2 words) - in progress
 - Next: Week 1, Lesson 3 (embeddings)
 
@@ -14,11 +14,13 @@
 - 2026-11-28 Sat: q2 done (first used 0.8 x 3, fixed to 0.8 x 4 = 3.2, "a"). q3 and q4 done. Lesson 1 passed.
 - 2026-11-29 Sun: started Lesson 2. Week 1 review and system design question moved to next week. L2 p1 done ("er", 11). p2, p3 guessed. TODO 1, 2, 3 done (strawberry = straw | berry). q1 to q4 done. Lesson 2 passed. Wrapped up; note in `notes/2026-11-29-tokens-and-bpe.md`.
 - 2026-11-30 Mon: started Lesson 2b. p1 done, traced row by row (slipped on "cat sat" -> on and "sat on" -> the, then got it). p2 guessed. Wrapped up; note in `notes/2026-11-30-context-of-two-words.md`.
+- 2026-12-02 Wed (00:16): TODO 1 (`train2`) done.
 
 ## Where I stopped
 
 - Week 1, Lesson 2b (look back 2 words): Part 1 done. p1 right (the cat sat on the mat). p2 guessed (fewer NEW, about 4 of 10).
-- Next step: Part 2, TODO 1 (`train2`) in `weeks/week-01/lesson-02b-look-back-two/two-words.ts`, then TODO 2 (slide the window), then q1 to q4.
+- Part 2, TODO 1 (`train2`) done.
+- Next step: TODO 2 (slide the window) in `two-words.ts`, then q1 to q4.
 - Then: Lesson 3 (embeddings), Lesson 4 (attention), then Week 2 (the raw Claude API).
 - Moved to next week, with Week 2: the Week 1 review and the Week 1 system design question.
 

@@ -25,9 +25,11 @@ export function train2(sentences: string[]): Counts {
     // Start at i = 2, so words[i - 2] and words[i - 1] always exist.
     for (let i = 2; i < words.length; i++) {
       const next = words[i];
-      // TODO(human): build the context key from the 2 words before `next`,
-      // then add 1 to the count of `next` after that context.
-      // Same 3 lines as Lesson 1's train(), with a different key. 3 to 4 lines.
+      // TODO 1 (done): count `next` after the 2 words before it.
+      const key = contextKey(words[i - 2], words[i - 1]);
+      const inner = counts.get(key) ?? new Map<string, number>();
+      inner.set(next, (inner.get(next) ?? 0) + 1);
+      counts.set(key, inner);
     }
   }
   return counts;
