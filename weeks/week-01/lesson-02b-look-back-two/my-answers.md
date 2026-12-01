@@ -46,3 +46,8 @@ Temperature 1: **6 of 10 NEW** (Lesson 1: 9 of 10). My p2 guess was fewer, about
 
 **q3.** Looking back 5 words with the same 4 sentences: what would the model mostly do?
 - My answer: It would mostly memorize and reproduce the training sentences. With almost every 5-word context appearing only once, it has very few alternative words to choose from and struggles to generate new combinations.
+
+**q4.** What does a real model need instead of a table of counts?
+- My answer (guess, right): embeddings (vector representations) that capture relationships and similarities between words, so it can recognize that "cat" and "dog" are related and share patterns. That lets it generalize to contexts it has never seen, instead of needing exact table matches.
+
+**Lesson 2b passed.**
