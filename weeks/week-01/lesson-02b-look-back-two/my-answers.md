@@ -43,3 +43,6 @@ Temperature 1: **6 of 10 NEW** (Lesson 1: 9 of 10). My p2 guess was fewer, about
   - the dog sat on the mat (NEW)
   - the dog sat on the rug (seen)
 - Note: the forks are not fully independent: "the dog" only leads to "sat".
+
+**q3.** Looking back 5 words with the same 4 sentences: what would the model mostly do?
+- My answer: It would mostly memorize and reproduce the training sentences. With almost every 5-word context appearing only once, it has very few alternative words to choose from and struggles to generate new combinations.
