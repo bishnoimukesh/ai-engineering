@@ -33,3 +33,13 @@ Temperature 1: **6 of 10 NEW** (Lesson 1: 9 of 10). My p2 guess was fewer, about
 
 **q1.** Why did the temperature 0 loop from Lesson 1 disappear?
 - My answer: Lesson 2b sees the two-word context "on the", which predicts "mat" rather than "cat". Lesson 1 sees only "the", which predicts "cat", creating the repeating loop.
+
+**q2.** Every sentence the 2-word model can write from "the", and how many are NEW?
+- My answer: 6 sentences, **3 NEW**.
+  - the cat sat on the mat (seen)
+  - the cat sat on the rug (NEW)
+  - the cat ate the fish (seen)
+  - the cat ate the bone (NEW)
+  - the dog sat on the mat (NEW)
+  - the dog sat on the rug (seen)
+- Note: the forks are not fully independent: "the dog" only leads to "sat".
