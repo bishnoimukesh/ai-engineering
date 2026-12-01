@@ -28,3 +28,8 @@ current = next;
 
 Temperature 0: `the cat sat on the mat` (matches p1).
 Temperature 1: **6 of 10 NEW** (Lesson 1: 9 of 10). My p2 guess was fewer, about 4: the direction was right.
+
+## Part 4: explain it back
+
+**q1.** Why did the temperature 0 loop from Lesson 1 disappear?
+- My answer: Lesson 2b sees the two-word context "on the", which predicts "mat" rather than "cat". Lesson 1 sees only "the", which predicts "cat", creating the repeating loop.
