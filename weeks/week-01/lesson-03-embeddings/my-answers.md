@@ -51,3 +51,7 @@ Nearest words: cat -> dog 1.00, bird 0.88, mat 0.50. bird -> cat 0.88, dog 0.88.
 **q2.** mat, rug, fish, bone and seed all score 1.00. Does the program think a fish is a kind of mat?
 - My answer: They all score 1.00 because their vectors point in exactly the same direction; like p2, cosine measures direction, not distance (fish [1, 1] is half of mat [2, 2]). The program isn't wrong: it only knows the neighbour patterns it was given, not what the words mean. More context would help, like a wider window that sees the words before the neighbours.
 - Note: with 2 words to the left, fish comes after "ate the" and mat after "on the", so they would split. More varied training data helps too.
+
+**q3.** cosine([3, 0], [0, 5]) by hand.
+- My answer: dot = 3x0 + 0x5 = 0. Lengths: sqrt(9) = 3 and sqrt(25) = 5. Cosine = 0 / (3 x 5) = **0**. The vectors are perpendicular: no directional similarity.
+- For words: 0 means they share no neighbours at all.
