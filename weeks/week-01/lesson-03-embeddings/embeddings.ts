@@ -34,6 +34,9 @@ export function buildProfiles(sentences: string[]): Map<string, Profile> {
       const after = "R:" + words[i + 1];
       // TODO(human): add 1 to `before` and add 1 to `after` in `profile`,
       // then store `profile` back in `profiles` under words[i]. 3 lines.
+      profile.set(before, (profile.get(before) ?? 0) + 1);
+      profile.set(after, (profile.get(after) ?? 0) + 1);
+      profiles.set(words[i], profile);
     }
   }
   return profiles;
