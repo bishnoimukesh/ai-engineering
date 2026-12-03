@@ -55,3 +55,8 @@ Nearest words: cat -> dog 1.00, bird 0.88, mat 0.50. bird -> cat 0.88, dog 0.88.
 **q3.** cosine([3, 0], [0, 5]) by hand.
 - My answer: dot = 3x0 + 0x5 = 0. Lengths: sqrt(9) = 3 and sqrt(25) = 5. Cosine = 0 / (3 x 5) = **0**. The vectors are perpendicular: no directional similarity.
 - For words: 0 means they share no neighbours at all.
+
+**q4.** Why would raw dot product make "the" look similar to almost everything, and how does cosine fix it?
+- My answer: "the" has large numbers in its vector, which produce large dot products with almost any word. Cosine divides by both vector lengths, so it compares direction rather than magnitude, just like in p2.
+
+**Lesson 3 passed.**
