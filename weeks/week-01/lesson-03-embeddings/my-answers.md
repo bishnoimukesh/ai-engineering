@@ -30,3 +30,14 @@ return sum;
 ```
 
 dot(cat, dog) = 8, dot(cat, mat) = 4. Only positions where both are non-zero add anything: cat and dog share 5 neighbours, cat and mat share only `L:the` (2 x 2 = 4).
+
+## Part 4: TODO 3, cosine
+
+```ts
+const dotProduct = dot(a, b);
+const lengthA = Math.sqrt(dot(a, a));
+const lengthB = Math.sqrt(dot(b, b));
+return dotProduct / (lengthA * lengthB);
+```
+
+Nearest words: cat -> dog 1.00, bird 0.88, mat 0.50. bird -> cat 0.88, dog 0.88. mat -> rug, fish, bone, seed all 1.00. Matches my p1 (dog) and p2 (direction: [1,2] and [2,4] score 1.00).

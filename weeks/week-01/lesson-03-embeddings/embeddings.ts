@@ -75,7 +75,10 @@ export function dot(a: number[], b: number[]): number {
 //   length(a)    = Math.sqrt(dot(a, a))
 export function cosine(a: number[], b: number[]): number {
   // TODO(human): 1 to 3 lines, using your dot().
-  throw new Error("TODO(human): cosine");
+  const dotProduct = dot(a, b);
+  const lengthA = Math.sqrt(dot(a, a));
+  const lengthB = Math.sqrt(dot(b, b));
+  return dotProduct / (lengthA * lengthB);
 }
 
 // ---------- Run the experiments ----------
