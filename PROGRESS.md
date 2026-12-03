@@ -21,7 +21,8 @@
 
 - Week 1, Lessons 1, 2, 2b and 3 passed.
 - Lesson 4 (attention): files ready in `weeks/week-01/lesson-04-attention/`. Part 1 done (p1 scores 0, 3, 2; p2 nature / money).
-- Next step: TODO 1 (`scores`).
+- TODO 1 (`scores`), TODO 2 (`softmax`), TODO 3 (`weightedSum`) done. All Lesson 4 code is done.
+- Next step: Part 5, q1 to q4.
 - Then: Week 2 (the raw Claude API), with the Week 1 review and the Week 1 system design question.
 
 ## Timetable

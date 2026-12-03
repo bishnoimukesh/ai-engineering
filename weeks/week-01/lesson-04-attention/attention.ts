@@ -30,7 +30,8 @@ function cosine(a: number[], b: number[]): number {
 //   scores([1,1,0], [[0,0,1], [3,0,0], [1,1,0]])  ->  [0, 3, 2]
 export function scores(focus: number[], vectors: number[][]): number[] {
   // TODO(human): 1 line with .map(), using dot().
-  throw new Error("TODO(human): scores");
+  return vectors.map((v) => dot(focus, v));
+  // throw new Error("TODO(human): scores");
 }
 
 // ---------- TODO 2: softmax ----------
@@ -40,7 +41,10 @@ export function scores(focus: number[], vectors: number[][]): number[] {
 //   softmax([0, 0])  ->  [0.5, 0.5]
 export function softmax(xs: number[]): number[] {
   // TODO(human): 3 to 4 lines.
-  throw new Error("TODO(human): softmax");
+  const expScores = xs.map((x) => Math.exp(x));
+  const total = expScores.reduce((sum, val) => sum + val, 0);
+  return expScores.map((x) => x / total);
+  // throw new Error("TODO(human): softmax");
 }
 
 // ---------- TODO 3: weighted sum ----------
@@ -50,7 +54,13 @@ export function softmax(xs: number[]): number[] {
 export function weightedSum(weights: number[], vectors: number[][]): number[] {
   const out: number[] = new Array(vectors[0].length).fill(0); // [0, 0, 0]
   // TODO(human): 2 nested loops (words, then positions). 3 to 5 lines.
-  throw new Error("TODO(human): weightedSum");
+  for (let i = 0; i < vectors.length; i++) {
+    for (let j = 0; j < vectors[i].length; j++) {
+      out[j] += weights[i] * vectors[i][j];
+    }
+  }
+  return out;
+  //throw new Error("TODO(human): weightedSum");
 }
 
 // ---------- Given: one attention step for one word ----------
