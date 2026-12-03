@@ -34,3 +34,7 @@ Weights in "the river bank": the 0.04, river 0.71, bank 0.26. New bank: [2.38, 0
 
 **q1.** What does attention do to "bank", and why did the two banks end up different?
 - My answer: Attention lets each word look at the other words in its sentence and give more weight to the relevant ones. The two banks ended up different because one paid more attention to "river" and the other to "money", which changed their vectors to reflect the meaning of each sentence.
+
+**q2.** softmax([0, 0, 0]), and what happens if every score is doubled?
+- My answer: softmax([0, 0, 0]) = **[0.33, 0.33, 0.33]**: equal scores share attention equally. Doubling to [0, 6, 4] makes river's weight **go up** from 0.71 (to about 0.88), because softmax makes larger differences stand out more. This is like temperature in Lesson 1: lower temperature makes the distribution sharper.
+- Note: real LLMs divide scores by the temperature before softmax. Doubling the scores is the same as temperature 0.5.
