@@ -8,6 +8,7 @@ npm run lesson1
 npm run lesson2
 npm run lesson2b
 npm run lesson3
+npm run lesson4
 ```
 
 ## How sessions work
