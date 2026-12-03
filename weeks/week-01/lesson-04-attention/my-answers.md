@@ -29,3 +29,8 @@ return out;
 ```
 
 Weights in "the river bank": the 0.04, river 0.71, bank 0.26. New bank: [2.38, 0.26, 0.04] (nature). In "the money bank": [0.26, 2.38, 0.04] (money). The two banks went from cosine 1.00 to 0.22. Matches my p1 and p2.
+
+## Part 5: explain it back
+
+**q1.** What does attention do to "bank", and why did the two banks end up different?
+- My answer: Attention lets each word look at the other words in its sentence and give more weight to the relevant ones. The two banks ended up different because one paid more attention to "river" and the other to "money", which changed their vectors to reflect the meaning of each sentence.
