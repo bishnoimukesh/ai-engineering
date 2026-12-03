@@ -1,8 +1,8 @@
 # My progress
 
 - Started: 2026-11-23 (Monday)
-- Last session: 2026-12-02 (Wednesday, after midnight)
-- Now: Week 1, Lesson 3 (embeddings) - not started
+- Last session: 2026-12-03 (Thursday)
+- Now: Week 1, Lesson 3 (embeddings) - in progress
 - Next: Week 1, Lesson 4 (attention)
 
 ## Session log
@@ -15,11 +15,13 @@
 - 2026-11-29 Sun: started Lesson 2. Week 1 review and system design question moved to next week. L2 p1 done ("er", 11). p2, p3 guessed. TODO 1, 2, 3 done (strawberry = straw | berry). q1 to q4 done. Lesson 2 passed. Wrapped up; note in `notes/2026-11-29-tokens-and-bpe.md`.
 - 2026-11-30 Mon: started Lesson 2b. p1 done, traced row by row (slipped on "cat sat" -> on and "sat on" -> the, then got it). p2 guessed. Wrapped up; note in `notes/2026-11-30-context-of-two-words.md`.
 - 2026-12-02 Wed (00:16): TODO 1 (`train2`) and TODO 2 done. 6 of 10 NEW (guessed about 4). q1 to q4 done. Lesson 2b passed.
+- 2026-12-03 Thu: started Lesson 3.
 
 ## Where I stopped
 
 - Week 1, Lessons 1, 2 and 2b passed.
-- Next step: Lesson 3, embeddings (my q4 guess in Lesson 2b already named them).
+- Lesson 3 (embeddings): files ready in `weeks/week-01/lesson-03-embeddings/`. Part 1 puzzle (p1, p2) not answered yet.
+- Next step: p1 and p2, then TODO 1 (`buildProfiles`).
 - Then: Lesson 4 (attention), then Week 2 (the raw Claude API).
 - Moved to next week, with Week 2: the Week 1 review and the Week 1 system design question.
 
@@ -35,7 +37,7 @@
 - Lesson 1: what is an LLM (next-word counts, temperature 0 and 1, hallucination) - passed 2026-11-28
 - Lesson 2: tokens (BPE tokenizer from scratch, "strawberry") - passed 2026-11-29
 - Lesson 2b: look back 2 words instead of 1 - passed 2026-12-02
-- Lesson 3: embeddings
+- Lesson 3: embeddings - in progress
 - Lesson 4: attention (the intuition)
 - System design question: moved to next week (with Week 2)
 - Week 1 review: moved to next week (with Week 2)
