@@ -41,3 +41,9 @@ return dotProduct / (lengthA * lengthB);
 ```
 
 Nearest words: cat -> dog 1.00, bird 0.88, mat 0.50. bird -> cat 0.88, dog 0.88. mat -> rug, fish, bone, seed all 1.00. Matches my p1 (dog) and p2 (direction: [1,2] and [2,4] score 1.00).
+
+## Part 5: explain it back
+
+**q1.** What is an embedding, and why did cat and dog score 1.00?
+- My answer: An embedding is a list of numbers that represents a word based on the words around it. Cat and dog scored 1.00 because they appeared in the same sentence patterns and had identical neighbouring-word patterns, so their vectors point in exactly the same direction.
+- Note: ours are counted from neighbours. A real LLM learns its embedding numbers during training, but the idea "similar words, similar vectors" is the same.
