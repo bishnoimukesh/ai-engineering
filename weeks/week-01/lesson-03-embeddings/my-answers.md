@@ -18,3 +18,15 @@ profiles.set(words[i], profile);
 ```
 
 cat and dog have identical profiles: `L:the 2, R:sat 1, R:ate 1, L:a 1, R:slept 1`.
+
+## Part 3: TODO 2, dot
+
+```ts
+let sum = 0;
+for (let i = 0; i < a.length; i++) {
+  sum += a[i] * b[i];
+}
+return sum;
+```
+
+dot(cat, dog) = 8, dot(cat, mat) = 4. Only positions where both are non-zero add anything: cat and dog share 5 neighbours, cat and mat share only `L:the` (2 x 2 = 4).

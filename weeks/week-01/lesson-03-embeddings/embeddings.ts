@@ -60,7 +60,12 @@ function toVectors(profiles: Map<string, Profile>): { dims: string[]; vectors: M
 // Both vectors have the same length.
 export function dot(a: number[], b: number[]): number {
   // TODO(human): 2 to 4 lines.
-  throw new Error("TODO(human): dot");
+  let sum = 0;
+  for (let i = 0; i < a.length; i++) {
+    sum += a[i] * b[i];
+  }
+  return sum;
+  // throw new Error("TODO(human): dot");
 }
 
 // ---------- TODO 3: cosine similarity ----------
