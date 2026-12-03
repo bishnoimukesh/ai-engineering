@@ -42,3 +42,9 @@ Weights in "the river bank": the 0.04, river 0.71, bank 0.26. New bank: [2.38, 0
 **q3.** Why did "the" get almost no attention, and why is that useful?
 - My answer: its vector [0, 0, 1] has no overlapping dimensions with bank [1, 1, 0], so their dot product is 0. That's useful because attention focuses on words like "river" that give meaningful context, so the model can work out which meaning of "bank" is intended.
 - Note: a score of 0 still gives e^0 = 1 in softmax, so "the" gets a small weight (0.04), never exactly 0.
+
+**q4.** Why is attention better than a fixed 2-word window? ("the bank by the river was steep")
+- My answer: "river" tells us that "bank" means the side of a river. A 2-word window looking at "the bank" would miss "river", but attention can look across the whole context and give "river" a higher weight because it is relevant.
+- Correction: here "river" comes after "bank". In a model that writes text, each token only looks back, so "bank" can't see "river" at first. But later tokens ("was", "steep") look back at both "bank" and "river", so the meaning is still put together. A 2-word window never could.
+
+**Lesson 4 passed. Week 1 done.**

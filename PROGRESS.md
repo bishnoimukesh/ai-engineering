@@ -2,8 +2,8 @@
 
 - Started: 2026-11-23 (Monday)
 - Last session: 2026-12-03 (Thursday)
-- Now: Week 1, Lesson 4 (attention) - in progress
-- Next: Week 2 (the raw Claude API), with the Week 1 review and system design question
+- Now: Week 2, Lesson 1 (the raw Claude API) - not started
+- Next: Week 1 review and system design question, alongside Week 2
 
 ## Session log
 
@@ -15,16 +15,13 @@
 - 2026-11-29 Sun: started Lesson 2. Week 1 review and system design question moved to next week. L2 p1 done ("er", 11). p2, p3 guessed. TODO 1, 2, 3 done (strawberry = straw | berry). q1 to q4 done. Lesson 2 passed. Wrapped up; note in `notes/2026-11-29-tokens-and-bpe.md`.
 - 2026-11-30 Mon: started Lesson 2b. p1 done, traced row by row (slipped on "cat sat" -> on and "sat on" -> the, then got it). p2 guessed. Wrapped up; note in `notes/2026-11-30-context-of-two-words.md`.
 - 2026-12-02 Wed (00:16): TODO 1 (`train2`) and TODO 2 done. 6 of 10 NEW (guessed about 4). q1 to q4 done. Lesson 2b passed.
-- 2026-12-03 Thu: started Lesson 3. p1, p2 right first try. TODO 1, 2, 3 done (cat -> dog 1.00, bird 0.88). q1 to q4 done. Lesson 3 passed, every answer right first try. Started Lesson 4. p1, p2 right first try. TODO 1, 2, 3 done (banks: cosine 1.00 -> 0.22). q1, q2, q3 done.
+- 2026-12-03 Thu: started Lesson 3. p1, p2 right first try. TODO 1, 2, 3 done (cat -> dog 1.00, bird 0.88). q1 to q4 done. Lesson 3 passed, every answer right first try. Started Lesson 4. p1, p2 right first try. TODO 1, 2, 3 done (banks: cosine 1.00 -> 0.22). q1 to q4 done. Lesson 4 passed. Week 1 lessons done.
 
 ## Where I stopped
 
-- Week 1, Lessons 1, 2, 2b and 3 passed.
-- Lesson 4 (attention): files ready in `weeks/week-01/lesson-04-attention/`. Part 1 done (p1 scores 0, 3, 2; p2 nature / money).
-- TODO 1 (`scores`), TODO 2 (`softmax`), TODO 3 (`weightedSum`) done. All Lesson 4 code is done.
-- Part 5: q1, q2 and q3 done.
-- Next step: Part 5, q4.
-- Then: Week 2 (the raw Claude API), with the Week 1 review and the Week 1 system design question.
+- Week 1 lessons all passed: 1, 2, 2b, 3, 4.
+- Next step: Week 2, the raw Claude API (messages, system prompt, streaming, context window, cost).
+- Also this week: the Week 1 review and the Week 1 system design question.
 
 ## Timetable
 
@@ -39,7 +36,7 @@
 - Lesson 2: tokens (BPE tokenizer from scratch, "strawberry") - passed 2026-11-29
 - Lesson 2b: look back 2 words instead of 1 - passed 2026-12-02
 - Lesson 3: embeddings - passed 2026-12-03
-- Lesson 4: attention (the intuition) - in progress
+- Lesson 4: attention (the intuition) - passed 2026-12-03
 - System design question: moved to next week (with Week 2)
 - Week 1 review: moved to next week (with Week 2)
 
