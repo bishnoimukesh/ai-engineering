@@ -47,3 +47,7 @@ Nearest words: cat -> dog 1.00, bird 0.88, mat 0.50. bird -> cat 0.88, dog 0.88.
 **q1.** What is an embedding, and why did cat and dog score 1.00?
 - My answer: An embedding is a list of numbers that represents a word based on the words around it. Cat and dog scored 1.00 because they appeared in the same sentence patterns and had identical neighbouring-word patterns, so their vectors point in exactly the same direction.
 - Note: ours are counted from neighbours. A real LLM learns its embedding numbers during training, but the idea "similar words, similar vectors" is the same.
+
+**q2.** mat, rug, fish, bone and seed all score 1.00. Does the program think a fish is a kind of mat?
+- My answer: They all score 1.00 because their vectors point in exactly the same direction; like p2, cosine measures direction, not distance (fish [1, 1] is half of mat [2, 2]). The program isn't wrong: it only knows the neighbour patterns it was given, not what the words mean. More context would help, like a wider window that sees the words before the neighbours.
+- Note: with 2 words to the left, fish comes after "ate the" and mat after "on the", so they would split. More varied training data helps too.
