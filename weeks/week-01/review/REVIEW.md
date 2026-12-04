@@ -24,4 +24,14 @@ Answer in the chat as `r1: ...`, and add `sure` or `guess`.
 
 ## System design question
 
-Coming after the quick questions.
+**An online shop wants AI-written product descriptions for its 50,000 products.** Each product has a name, a category, and a spec table (size, material, price, and so on). Today, writers take about 10 minutes per product.
+
+Design the system. Using only Week 1 ideas, answer:
+
+1. **Hallucination.** How could the model invent a wrong spec (a "waterproof" jacket that isn't)? What would you put in the request so it sticks to the real facts? How would you catch the ones that slip through?
+2. **Temperature.** What temperature would you use, and why? What goes wrong at 0, and what goes wrong at 1?
+3. **Tokens and cost.** The API charges per token. Roughly how would you estimate the cost of 50,000 descriptions? What makes one product cost more than another (think Lesson 2)?
+4. **Context.** Some products have a 200-row spec table. What problem might that cause, and what would you do about it?
+5. **The rollout.** How would you start small and check quality before running all 50,000?
+
+Write 2 to 4 sentences per part, as `sd1: ...` to `sd5: ...`. There is no single right answer: I'll push back on anything that would break in production.
