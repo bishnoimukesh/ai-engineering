@@ -1,7 +1,7 @@
 # My progress
 
 - Started: 2026-11-23 (Monday)
-- Last session: 2026-12-03 (Thursday), wrapped up 23:05
+- Last session: 2026-12-04 (Friday)
 - Now: Week 2, Lesson 1 (the raw Claude API) - not started
 - Next: Week 1 review and system design question, alongside Week 2
 
@@ -16,11 +16,13 @@
 - 2026-11-30 Mon: started Lesson 2b. p1 done, traced row by row (slipped on "cat sat" -> on and "sat on" -> the, then got it). p2 guessed. Wrapped up; note in `notes/2026-11-30-context-of-two-words.md`.
 - 2026-12-02 Wed (00:16): TODO 1 (`train2`) and TODO 2 done. 6 of 10 NEW (guessed about 4). q1 to q4 done. Lesson 2b passed.
 - 2026-12-03 Thu: started Lesson 3. p1, p2 right first try. TODO 1, 2, 3 done (cat -> dog 1.00, bird 0.88). q1 to q4 done. Lesson 3 passed, every answer right first try. Started Lesson 4. p1, p2 right first try. TODO 1, 2, 3 done (banks: cosine 1.00 -> 0.22). q1 to q4 done. Lesson 4 passed. Week 1 lessons done. Wrapped up; notes in `notes/2026-12-02-more-context-fewer-inventions.md`, `notes/2026-12-03-embeddings.md`, `notes/2026-12-03-attention.md`.
+- 2026-12-04 Fri: Week 1 review, r1 to r3 done (r2 needed a reminder of the `>` tie rule).
 
 ## Where I stopped
 
 - Week 1 lessons all passed: 1, 2, 2b, 3, 4.
-- Next, Friday (light review, about 1 hour): the Week 1 review, then the Week 1 system design question.
+- Week 1 review: r1 to r3 done (`weeks/week-01/review/`). r4 to r6 not answered yet.
+- Next: r4 to r6, then the Week 1 system design question.
 - Then, Saturday (building day): Week 2, the raw Claude API (messages, system prompt, streaming, context window, cost).
 
 ## Timetable
